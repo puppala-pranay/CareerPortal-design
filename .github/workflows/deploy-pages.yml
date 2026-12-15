@@ -6,6 +6,7 @@ on:
     paths:
       - 'index.html'
       - 'UX-BLUEPRINT.md'
+      - 'MOBILE-UX-SPEC.md'
       - '.github/workflows/deploy-pages.yml'
   workflow_dispatch:
 
@@ -32,7 +33,7 @@ jobs:
       - name: Prepare static site
         run: |
           mkdir -p _site
-          cp index.html UX-BLUEPRINT.md _site/
+          cp index.html UX-BLUEPRINT.md MOBILE-UX-SPEC.md _site/
           echo 'CareerPortal UX concept — fictional demo data; no real submissions.' > _site/README.txt
           touch _site/.nojekyll
       - name: Upload Pages artifact
