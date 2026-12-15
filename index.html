@@ -30,6 +30,9 @@
   .job{grid-template-columns:36px minmax(0,1fr);gap:9px;padding:12px}
   .job .jobactions{grid-column:1/-1;display:flex;justify-content:flex-end}
   .job .jobactions .btn{min-height:40px}
+
+  /* Dashboard recommendation cards have no .jobactions wrapper: place CTA on its own full-width row. */
+  #dashboard .job > .btn{grid-column:1 / -1;width:100%;min-height:44px;justify-self:stretch;}
   .toolbar{display:grid;grid-template-columns:1fr 1fr;gap:8px}
   .toolbar .search{grid-column:1/-1;width:100%;min-width:0}
   .toolbar .field{width:100%;min-height:42px}
