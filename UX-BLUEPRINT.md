@@ -1,6 +1,6 @@
 # CareerPortal UX Blueprint v1
 
-**Status:** Interactive concept / proposal — not approved final UI. **Date:** 2026-12-15. **Target:** Web MVP, desktop-first with responsive layouts.
+**Status:** Interactive concept / proposal — not approved final UI. **Date:** 2026-12-15. **Target:** Web MVP, desktop and mobile-responsive layouts. Mobile is a first-class responsive design target; native iOS/Android is deferred.
 
 ## Experience objective
 Optimise for qualified interview opportunities per candidate. The experience should make job discovery, match reasoning, application preparation, review and tracking understandable and trustworthy.
@@ -80,6 +80,10 @@ The clickable concept is a self-contained HTML page. It includes dashboard, job 
 | Settings | Notifications, integration state, consent and privacy APIs |
 
 The existing OpenAPI file covers only initial Phase 1 endpoints. This mapping is a design dependency list, not a claim all routes exist.
+
+## Mobile responsive design
+
+See [MOBILE-UX-SPEC.md](MOBILE-UX-SPEC.md) for mobile navigation, screen-by-screen layouts, touch interactions, responsive behaviour and acceptance checks. The shared prototype uses a five-item mobile bottom navigation (Home, Jobs, Saved, Applied, Profile), stacked content, touch-sized controls, and a temporary drawer for secondary navigation. Application review is section-by-section rather than a side-by-side document comparison.
 
 ## Open design decisions
 - Product brand/logo and exact visual tokens.
